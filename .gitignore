@@ -1,0 +1,17 @@
+*.class
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.der
+*.jks
+*.keystore
+tmp/
+build/
+dist/
+vendor/
